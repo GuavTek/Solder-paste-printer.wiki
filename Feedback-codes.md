@@ -15,6 +15,10 @@ A - Buffer is available, followed by which buffer
 
 B - New block detected (Only in verbose mode)
 
+C - Missing Callback function
+
+D - Dwell finished, only when verbose is enabled
+
 E - The arm hit the edge unexpectedly, followed by the axis (X/Y/Z)
 
 F - A buffer is full, followed by which buffer
