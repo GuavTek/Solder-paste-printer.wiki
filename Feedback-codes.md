@@ -23,6 +23,7 @@ E - The arm hit the edge unexpectedly, followed by the axis (X/Y/Z)
 
 F - A buffer is full, followed by which buffer
 * B - Block buffer
+* T - RTC timer
 
 H - It received a short word (Two consecutive letters), followed by the first letter
 
