@@ -7,6 +7,7 @@ The G-codes currently supported by AVR-program:
 * G17 (Select XY plane)
 * G18 (Select ZX plane)
 * G19 (Select YZ plane)
+* G20 (Set unit inch)
 * G21 (Set unit millimeter)
 * G28 (Home)
 * G45 (Axis +1) Increments an axis selected by (G17-G19)
@@ -34,7 +35,6 @@ The G-codes currently supported by AVR-program:
 G-codes that may be implemented later:
 * G2 (Arc clockwise)
 * G3 (Arc counter-clockwise)
-* G20 (Set unit inches)
 * I (Arc center X)
 * J (Arc center Y)
 * K (Arc center Z)
@@ -44,7 +44,9 @@ G-codes that may be implemented later:
 Real-time codes (performed immediately):
 * @ (Reset), performs a soft-reset
 * ? (Status), AVR will print some info about its current state
-* ~ (Cycle start), continues printing when printer has been halted
+* | (Cycle start), continues printing when printer has been halted
+* Tab (Pause), temporarily halts print
+* Ctrl+Backspace (Skip), skips processing of current line
 * Ctrl+X (Abort), stops printing and return to idle state
 
 Some quirks of the program:
